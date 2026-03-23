@@ -1,10 +1,10 @@
- CurlCred Smart Contract
+ StyleSwapSmart Contract
 
-CurlCred is a Claritybased smart contract for a microlending platform that empowers established stylists to provide small loans to new stylists for equipment and training purposes. The contract manages the entire loan lifecycle from creation through repayment and completion.
+StyleSwapis a Claritybased smart contract for a microlending platform that empowers established stylists to provide small loans to new stylists for equipment and training purposes. The contract manages the entire loan lifecycle from creation through repayment and completion.
 
  Overview
 
-CurlCred enables financial inclusion within the beauty industry by creating a peertopeer lending mechanism. Established stylists can offer loans to emerging professionals, fostering community growth and skill development while earning interest on their capital.
+StyleSwapenables financial inclusion within the beauty industry by creating a peertopeer lending mechanism. Established stylists can offer loans to emerging professionals, fostering community growth and skill development while earning interest on their capital.
 
  Features
 
